@@ -56,7 +56,8 @@ Add your repository URL to the app:
 ```
 https://raw.githubusercontent.com/<username>/<repo>/plugins/<tag>/.dist/plugins.min.json
 ```
-
+This plugins repo:
+https://raw.githubusercontent.com/Xyzerk/lnreader-plugins/plugins/v3.0.0/.dist/plugins.min.json
 **From Localhost:**
 
 ```bash
